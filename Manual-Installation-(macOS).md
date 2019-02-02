@@ -19,6 +19,7 @@
  9. **Drag** the Managed window into the Terminal.
     * The Terminal will now read `cd` and then the path to the Managed directory.
  10. Press Enter. The Terminal will now be in the Managed directory.
+    * Here's a gif showing steps 8-10
  11. Run the command: `mono MonoMod.exe Assembly-CSharp.dll`. MonoMod will run and create a new file called `MONOMODDED_Assembly-CSharp.dll`
  12. Rename MONOMODDED_Assembly-CSharp.dll to Assembly-CSharp.dll. Replace the existing file.
  13. Run the game at least once.
