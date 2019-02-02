@@ -20,7 +20,7 @@
     * The Terminal will now read `cd` and then the path to the Managed directory.
  10. Press Enter. The Terminal will now be in the Managed directory.
      * Here's a gif showing steps 8-10: ![gif](https://user-images.githubusercontent.com/37142182/52159861-ead23b00-26f5-11e9-8989-a4d674d8764b.gif)
- 11. Run the command: `mono MonoMod.exe Assembly-CSharp.dll`. MonoMod will run and create a new file called `MONOMODDED_Assembly-CSharp.dll`
+ 11. In the Terminal, run the command: `mono MonoMod.exe Assembly-CSharp.dll`. MonoMod will run and create a new file called `MONOMODDED_Assembly-CSharp.dll`
  12. Rename MONOMODDED_Assembly-CSharp.dll to Assembly-CSharp.dll. Replace the existing file.
  13. Run the game at least once.
  14. Now, you can edit the game files at `~/Library/Application Support/unity.Thomas Moon Kang.OneStepFromEden/DataFiles`
